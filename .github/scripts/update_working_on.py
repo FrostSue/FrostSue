@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Refresh the "Currently Working On" section of README.md (stdlib only)."""
+import datetime
 import json
 import re
 import sys
@@ -80,6 +81,12 @@ def main():
     e = content.index(END)
     if e < s:
         fail("markers out of order in README")
+
+    today = datetime.datetime.now(
+        datetime.timezone(datetime.timedelta(hours=3))
+    ).strftime("%Y-%m-%d")  # Europe/Istanbul (fixed UTC+3)
+    lines.append("")
+    lines.append(f"<sub>Last updated: {today}</sub>")
 
     block = START + nl + nl.join(lines) + nl + END
     new = content[:s] + block + content[e + len(END):]
