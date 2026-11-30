@@ -10,8 +10,8 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 
 ### 🔧 Currently Working On
 
-- **mia-of** &mdash; A landing page / web project
-- **Phone-Tether-Tunnel** &mdash; Improving VLESS tunnel routing and UDP stability
+<!-- WORKING-ON:START -->
+<!-- WORKING-ON:END -->
 
 ---
 
