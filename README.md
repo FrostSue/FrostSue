@@ -1,8 +1,17 @@
 # Hey, I'm Emirhan (FrostSue) 👋
 
+![Profile Views](https://komarev.com/ghpvc/?username=FrostSue&color=7aa2f7&style=flat-square)
+
 I'm an independent developer building Telegram bots, desktop tools, and mobile apps.
 
 Most of my projects revolve around **Python** bots and automations, **C#** desktop utilities, and **Flutter** mobile apps.
+
+---
+
+### 🔧 Currently Working On
+
+- **mia-of** &mdash; A landing page / web project
+- **Phone-Tether-Tunnel** &mdash; Improving VLESS tunnel routing and UDP stability
 
 ---
 
@@ -29,9 +38,15 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### GitHub Metrics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=FrostSue&show_icons=true&theme=tokyonight&hide_border=true&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&bg_color=16161e" alt="FrostSue GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=FrostSue&show_icons=true&theme=tokyonight&hide_border=true&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&bg_color=16161e&hide=contribs" alt="FrostSue GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FrostSue&layout=compact&theme=tokyonight&hide_border=true&title_color=7aa2f7&text_color=c0caf5&bg_color=16161e" alt="Top Languages" />
 </p>
+
+---
+
+### Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/FrostSue/FrostSue/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
@@ -51,5 +66,4 @@ If you find my projects helpful, you can support my open-source work:
 
 - **Telegram:** [@FrostSue](https://t.me/FrostSue)
 - **Discord:** `@frostsue`
-- **Email:** [emirhan_58600@hotmail.com](mailto:emirhan_58600@hotmail.com)
 - **Website:** [frostsue.github.io](https://frostsue.github.io/)
