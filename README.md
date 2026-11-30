@@ -11,6 +11,9 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### 🔧 Currently Working On
 
 <!-- WORKING-ON:START -->
+- [**Winter-Desk**](https://github.com/FrostSue/Winter-Desk)
+- [**g-comment-telegram-bot**](https://github.com/FrostSue/g-comment-telegram-bot)
+- [**tamircim-oto-tamir**](https://github.com/FrostSue/tamircim-oto-tamir) &mdash; Tamircim Oto Tamir Resmi Web Sitesi - Suşehri Sivas
 <!-- WORKING-ON:END -->
 
 ---
