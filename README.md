@@ -11,11 +11,11 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### 🔧 Currently Working On
 
 <!-- WORKING-ON:START -->
-- [**Winter-Desk**](https://github.com/FrostSue/Winter-Desk)
-- [**g-comment-telegram-bot**](https://github.com/FrostSue/g-comment-telegram-bot)
-- [**tamircim-oto-tamir**](https://github.com/FrostSue/tamircim-oto-tamir) &mdash; Tamircim Oto Tamir Resmi Web Sitesi - Suşehri Sivas
+- [**g-comment-telegram-bot**](https://github.com/FrostSue/g-comment-telegram-bot) &mdash; Telegram bot that drafts Google Business Profile review replies with Gemini and publishes them after admin approval.
+- [**Winter-Desk**](https://github.com/FrostSue/Winter-Desk) &mdash; Ambient winter desktop companion for Windows 10/11 with window-aware snowfall, snow accumulation, holiday companions and decorations.
+- [**cs2-trade-tracker**](https://github.com/FrostSue/cs2-trade-tracker) &mdash; Next.js and TypeScript dashboard for tracking CS skin trades, profit and statistics, with NextAuth login and a Prisma/PostgreSQL backend.
 
-<sub>Last updated: 2026-11-30</sub>
+<sub>Last updated: 2026-12-02</sub>
 <!-- WORKING-ON:END -->
 
 ---
