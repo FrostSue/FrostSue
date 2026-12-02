@@ -43,8 +43,8 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### GitHub Metrics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=FrostSue&show_icons=true&theme=tokyonight&hide_border=true&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&bg_color=16161e&hide=contribs" alt="FrostSue GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FrostSue&layout=compact&theme=tokyonight&hide_border=true&title_color=7aa2f7&text_color=c0caf5&bg_color=16161e" alt="Top Languages" />
+  <img src="./assets/github-stats.svg" alt="FrostSue GitHub Stats" />
+  <img src="./assets/top-langs.svg" alt="Top Languages" />
 </p>
 
 ---
