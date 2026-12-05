@@ -11,9 +11,9 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### 🔧 Currently Working On
 
 <!-- WORKING-ON:START -->
-- [**Spotilie-Bot**](https://github.com/FrostSue/Spotilie-Bot) &mdash; Telegram bot for Spotilie — beautifully designed now-playing cards, stats, and recent plays
 - [**Spotilie**](https://github.com/FrostSue/Spotilie) &mdash; Real-time Spotify stats tracker with live dashboard, embeddable widget, and GitHub README badge
-- [**g-comment-telegram-bot**](https://github.com/FrostSue/g-comment-telegram-bot) &mdash; Telegram bot that drafts Google Business Profile review replies with Gemini and publishes them after admin approval.
+- [**frostsue.github.io**](https://github.com/FrostSue/frostsue.github.io) &mdash; Nocturnal Workspace &amp; Personal Portfolio
+- [**Spotilie-Bot**](https://github.com/FrostSue/Spotilie-Bot) &mdash; Telegram bot for Spotilie — beautifully designed now-playing cards, stats, and recent plays
 
 <sub>Last updated: 2026-12-05</sub>
 <!-- WORKING-ON:END -->
