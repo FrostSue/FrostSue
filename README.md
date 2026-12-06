@@ -11,11 +11,11 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### 🔧 Currently Working On
 
 <!-- WORKING-ON:START -->
-- [**Spotilie**](https://github.com/FrostSue/Spotilie) &mdash; Real-time Spotify stats tracker with live dashboard, embeddable widget, and GitHub README badge
-- [**frostsue.github.io**](https://github.com/FrostSue/frostsue.github.io) &mdash; Nocturnal Workspace &amp; Personal Portfolio
 - [**Spotilie-Bot**](https://github.com/FrostSue/Spotilie-Bot) &mdash; Telegram bot for Spotilie — beautifully designed now-playing cards, stats, and recent plays
+- [**Spotilie**](https://github.com/FrostSue/Spotilie) &mdash; Real-time Spotify stats tracker with live dashboard, embeddable widget, and GitHub README badge
+- [**lightly-project**](https://github.com/FrostSue/lightly-project)
 
-<sub>Last updated: 2026-12-05</sub>
+<sub>Last updated: 2026-12-06</sub>
 <!-- WORKING-ON:END -->
 
 ---
