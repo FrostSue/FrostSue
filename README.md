@@ -11,11 +11,11 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### 🔧 Currently Working On
 
 <!-- WORKING-ON:START -->
-- [**Phone-Tether-Tunnel**](https://github.com/FrostSue/Phone-Tether-Tunnel) &mdash; Share your phone's VLESS tunnel \(Exclave on Android, Shadowrocket on iOS\) with a Windows PC over hotspot or USB all traffic, including Discord voice \(UDP\), goes through the phone's VPN.
+- [**SRI-Uninstaller**](https://github.com/FrostSue/SRI-Uninstaller)
 - [**lightly-project**](https://github.com/FrostSue/lightly-project)
-- [**Spotilie-Bot**](https://github.com/FrostSue/Spotilie-Bot) &mdash; Telegram bot for Spotilie — beautifully designed now-playing cards, stats, and recent plays
+- [**Phone-Tether-Tunnel**](https://github.com/FrostSue/Phone-Tether-Tunnel) &mdash; Share your phone's VLESS tunnel \(Exclave on Android, Shadowrocket on iOS\) with a Windows PC over hotspot or USB all traffic, including Discord voice \(UDP\), goes through the phone's VPN.
 
-<sub>Last updated: 2026-12-07</sub>
+<sub>Last updated: 2026-12-08</sub>
 <!-- WORKING-ON:END -->
 
 ---
