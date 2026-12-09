@@ -24,7 +24,7 @@ def clean(text):
     text = re.sub(r"\s+", " ", text or "").strip()
     text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     text = text.replace("--", "&#45;&#45;")
-    for ch in "\\`*_[]()|~":
+    for ch in "\\`*_[]|~":
         text = text.replace(ch, "\\" + ch)
     return text
 
