@@ -11,11 +11,11 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### 🔧 Currently Working On
 
 <!-- WORKING-ON:START -->
-- [**SRI-Uninstaller**](https://github.com/FrostSue/SRI-Uninstaller)
+- [**SRI-Uninstaller**](https://github.com/FrostSue/SRI-Uninstaller) &mdash; Windows installer/uninstaller management tool — scan, list and remove installed apps with a clean Tauri + Vue 3 interface
 - [**lightly-project**](https://github.com/FrostSue/lightly-project)
 - [**Phone-Tether-Tunnel**](https://github.com/FrostSue/Phone-Tether-Tunnel) &mdash; Share your phone's VLESS tunnel \(Exclave on Android, Shadowrocket on iOS\) with a Windows PC over hotspot or USB all traffic, including Discord voice \(UDP\), goes through the phone's VPN.
 
-<sub>Last updated: 2026-12-08</sub>
+<sub>Last updated: 2026-12-09</sub>
 <!-- WORKING-ON:END -->
 
 ---
