@@ -23,7 +23,6 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### Featured Projects
 
 - [**TG2XPoster**](https://github.com/FrostSue/TG2XPoster) &mdash; Real-time automation tool mirroring Telegram channel posts to X (Twitter) with smart media album grouping and auto-threading.
-- [**Phone-Tether-Tunnel**](https://github.com/FrostSue/Phone-Tether-Tunnel) &mdash; Shares your phone's VLESS tunnel with a Windows PC over USB or Hotspot, routing all desktop traffic including Discord voice (UDP).
 - [**Winter-Desk**](https://github.com/FrostSue/Winter-Desk) &mdash; Ambient winter desktop companion for Windows featuring window-aware snowfall simulation, physics, and interactive decorations.
 - [**LinguaDash**](https://github.com/FrostSue/LinguaDash) &mdash; Fast-paced English vocabulary challenge game built with Flutter and Dart.
 - [**Free-UAV-Forecast**](https://github.com/FrostSue/Free-UAV-Forecast) &mdash; Pre-flight drone weather inspection tool with wind interpolation and storm alerts.
@@ -33,10 +32,10 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ### Tech Stack
 
 #### Languages & Frameworks
-[![Languages & Frameworks](https://skillicons.dev/icons?i=python,ts,js,cs,dart,flutter,flask,docker)](https://skillicons.dev)
+[![Languages & Frameworks](https://skillicons.dev/icons?i=python,ts,js,cs,dart,flutter,rust,flask,docker)](https://skillicons.dev)
 
 #### Tools & Environment
-[![Tools & Environment](https://skillicons.dev/icons?i=windows,git,github,vscode)](https://skillicons.dev)
+[![Tools & Environment](https://skillicons.dev/icons?i=windows,git,github,vscode,tauri,vue)](https://skillicons.dev)
 
 ---
 
