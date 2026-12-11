@@ -15,7 +15,7 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 - [**lightly-project**](https://github.com/FrostSue/lightly-project)
 - [**Phone-Tether-Tunnel**](https://github.com/FrostSue/Phone-Tether-Tunnel) &mdash; Share your phone's VLESS tunnel (Exclave on Android, Shadowrocket on iOS) with a Windows PC over hotspot or USB all traffic, including Discord voice (UDP), goes through the phone's VPN.
 
-<sub>Last updated: 2026-12-10</sub>
+<sub>Last updated: 2026-12-12</sub>
 <!-- WORKING-ON:END -->
 
 ---
