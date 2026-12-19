@@ -15,7 +15,7 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 - [**ChloroScan**](https://github.com/FrostSue/ChloroScan) &mdash; Classical computer vision system for agricultural leaf disease detection and chlorophyll health ratio analysis — no deep learning, no GPU required
 - [**SRI-Uninstaller**](https://github.com/FrostSue/SRI-Uninstaller) &mdash; Windows installer/uninstaller management tool — scan, list and remove installed apps with a clean Tauri + Vue 3 interface
 
-<sub>Last updated: 2026-12-18</sub>
+<sub>Last updated: 2026-12-19</sub>
 <!-- WORKING-ON:END -->
 
 ---
