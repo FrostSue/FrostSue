@@ -2,6 +2,7 @@
 """Refresh the "Currently Working On" section of README.md (stdlib only)."""
 import datetime
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -30,14 +31,15 @@ def clean(text):
 
 
 def fetch():
-    req = urllib.request.Request(
-        URL,
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "working-on-updater",
-            "X-GitHub-Api-Version": "2022-11-28",
-        },
-    )
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "working-on-updater",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:  # avoids the shared-runner limit on anonymous requests
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(URL, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
             data = json.loads(resp.read().decode("utf-8"))
