@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="34" viewBox="0 0 156 34" role="img" aria-labelledby="t">
+<title id="t">Buy Me a Coffee</title>
+<rect x=".5" y=".5" width="155" height="33" rx="8" fill="#fff1f6" stroke="#db2777" stroke-opacity=".4"/>
+<g transform="translate(13 9)" fill="none" stroke="#e11d48" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6H11.5V10.5A3 3 0 0 1 8.5 13.5H5.5A3 3 0 0 1 2.5 10.5ZM11.5 7.2H12.7A1.7 1.7 0 0 1 12.7 10.8H11.5M5.3 1.7V3.7M8.7 1.7V3.7"/></g>
+<text x="90.5" y="21.7" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#4a1d3a">Buy Me a Coffee</text>
+</svg>
