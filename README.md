@@ -18,10 +18,10 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ## <picture><img src="./assets/kanji-projects.svg" height="24" align="absmiddle" alt=""></picture> Featured Projects
 
 <p align="center">
-  <a href="https://github.com/FrostSue/Phone-Tether-Tunnel"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-phone-tether-tunnel-light.svg"><img src="./assets/project-phone-tether-tunnel-dark.svg" width="418" alt="Phone-Tether-Tunnel: shares your phone's VLESS tunnel with a Windows PC over USB or Hotspot"></picture></a>
-  <a href="https://github.com/FrostSue/Winter-Desk"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-winter-desk-light.svg"><img src="./assets/project-winter-desk-dark.svg" width="418" alt="Winter-Desk: ambient winter desktop companion for Windows"></picture></a>
-  <a href="https://github.com/FrostSue/LinguaDash"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-linguadash-light.svg"><img src="./assets/project-linguadash-dark.svg" width="418" alt="LinguaDash: fast-paced English vocabulary game built with Flutter"></picture></a>
-  <a href="https://github.com/FrostSue/Free-UAV-Forecast"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-free-uav-forecast-light.svg"><img src="./assets/project-free-uav-forecast-dark.svg" width="418" alt="Free-UAV-Forecast: pre-flight drone weather inspection tool"></picture></a>
+  <a href="https://github.com/FrostSue/Phone-Tether-Tunnel"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-phone-tether-tunnel-light.svg"><img src="./assets/project-phone-tether-tunnel-dark.svg" width="370" alt="Phone-Tether-Tunnel: shares your phone's VLESS tunnel with a Windows PC over USB or Hotspot"></picture></a>
+  <a href="https://github.com/FrostSue/Winter-Desk"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-winter-desk-light.svg"><img src="./assets/project-winter-desk-dark.svg" width="370" alt="Winter-Desk: ambient winter desktop companion for Windows"></picture></a>
+  <a href="https://github.com/FrostSue/LinguaDash"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-linguadash-light.svg"><img src="./assets/project-linguadash-dark.svg" width="370" alt="LinguaDash: fast-paced English vocabulary game built with Flutter"></picture></a>
+  <a href="https://github.com/FrostSue/Free-UAV-Forecast"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-free-uav-forecast-light.svg"><img src="./assets/project-free-uav-forecast-dark.svg" width="370" alt="Free-UAV-Forecast: pre-flight drone weather inspection tool"></picture></a>
 </p>
 
 ## <picture><img src="./assets/kanji-working.svg" height="24" align="absmiddle" alt=""></picture> Currently Working On
@@ -47,8 +47,8 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ## <picture><img src="./assets/kanji-metrics.svg" height="24" align="absmiddle" alt=""></picture> GitHub Metrics
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg"><img src="./assets/github-stats-dark.svg" width="418" alt="FrostSue GitHub stats: stars, commits, public repos, pull requests, issues and followers"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg"><img src="./assets/top-langs-dark.svg" width="418" alt="Most used languages across public repositories"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg"><img src="./assets/github-stats-dark.svg" width="370" alt="FrostSue GitHub stats: stars, commits, public repos, pull requests, issues and followers"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg"><img src="./assets/top-langs-dark.svg" width="370" alt="Most used languages across public repositories"></picture>
 </p>
 
 <p align="center">

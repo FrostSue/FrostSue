@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="412" height="156" viewBox="0 0 412 156" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="156" viewBox="0 0 370 156" role="img" aria-labelledby="t">
 <title id="t">Free-UAV-Forecast</title>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7fa"/><stop offset="1" stop-color="#fdeaf2"/></linearGradient><clipPath id="card"><rect width="412" height="156" rx="10"/></clipPath></defs>
-<rect width="412" height="156" rx="10" fill="url(#bg)"/>
-<g clip-path="url(#card)"><g transform="translate(390 20) rotate(14) scale(3.1)" fill="#db2777" opacity=".13"><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(0)"/><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(72)"/><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(144)"/><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(216)"/><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(288)"/></g></g>
-<rect x=".5" y=".5" width="411" height="155" rx="9.5" fill="none" stroke="#db2777" stroke-opacity=".32"/>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7fa"/><stop offset="1" stop-color="#fdeaf2"/></linearGradient><clipPath id="card"><rect width="370" height="156" rx="10"/></clipPath></defs>
+<rect width="370" height="156" rx="10" fill="url(#bg)"/>
+<g clip-path="url(#card)"><g transform="translate(348 20) rotate(14) scale(3.1)" fill="#db2777" opacity=".13"><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(0)"/><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(72)"/><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(144)"/><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(216)"/><path d="M0-2C-7-7-6-15-2-17L0-15L2-17C6-15 7-7 0-2Z" transform="rotate(288)"/></g></g>
+<rect x=".5" y=".5" width="369" height="155" rx="9.5" fill="none" stroke="#db2777" stroke-opacity=".32"/>
 <text x="22" y="36" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="700" fill="#e11d48" text-anchor="start">&gt;</text>
 <text x="40" y="36" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="700" fill="#4a1d3a" text-anchor="start">Free-UAV-Forecast</text>
-<text x="22" y="64" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5b2a47" text-anchor="start">Pre-flight drone weather inspection tool with wind</text>
-<text x="22" y="84" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5b2a47" text-anchor="start">interpolation and storm alerts.</text>
+<text x="22" y="64" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5b2a47" text-anchor="start">Pre-flight drone weather inspection tool with</text>
+<text x="22" y="84" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5b2a47" text-anchor="start">wind interpolation and storm alerts.</text>
 <circle cx="27" cy="134.5" r="5" fill="#f1e05a" stroke="#8a4a6c" stroke-opacity=".5"/>
 <text x="39" y="139" font-family="-apple-system, 'Segoe UI', 'Noto Sans', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8a4a6c" text-anchor="start">JavaScript</text>
 <svg x="140" y="127.5" width="14" height="14" viewBox="0 0 16 16"><path fill="#e11d48" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>

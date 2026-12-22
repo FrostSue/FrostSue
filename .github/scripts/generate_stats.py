@@ -39,7 +39,7 @@ THEMES = {
         "text": "#5b2a47", "muted": "#8a4a6c", "accent": "#e11d48", "track": "#f3c9db",
     },
 }
-W = 412  # shared card width, so two cards fit side by side
+W = 370  # shared card width: two cards plus the gap fit a 750px wide README
 FONT = "-apple-system, 'Segoe UI', 'Noto Sans', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
 MONO = "ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace"
 FALLBACK_COLOR = "#8a8fa8"
@@ -204,7 +204,7 @@ def stats_svg(s, t):
         ("issues", "Issues", s["issues"]),
         ("followers", "Followers", s["followers"]),
     ]
-    columns = (22, 144, 290)
+    columns = (22, 134, 268)
     body = []
     for i, (key, label, val) in enumerate(cells):
         x, y = columns[i % 3], 82 + (i // 3) * 58
@@ -229,17 +229,17 @@ def langs_svg(langs, t):
         x += seg
     body.append("</g>")
     for i, (name, v) in enumerate(top):
-        cx, cy = bx + (i % 2) * 192, 98 + (i // 2) * 27
+        cx, cy = bx + (i % 2) * 172, 98 + (i // 2) * 27
         body.append(f'<circle cx="{cx + 5}" cy="{cy - 4.5}" r="5" fill="{escape(v["color"])}" stroke="{t["muted"]}" stroke-opacity=".5"/>')
         body.append(text(cx + 18, cy, name, 13, t["text"], 600))
-        body.append(text(cx + 172, cy, f"{100 * v['size'] / total:.1f}%", 13, t["muted"], anchor="end"))
+        body.append(text(cx + 154, cy, f"{100 * v['size'] / total:.1f}%", 13, t["muted"], anchor="end"))
     return card(t, 180, "Top languages", "Top Languages", body)
 
 
 def project_svg(repo, t):
     lines = textwrap.wrap(
         " ".join((FEATURED[repo["name"]] or repo["description"] or "").split()),
-        width=54, max_lines=3, placeholder="…",
+        width=48, max_lines=3, placeholder="…",
     )
     body = [text(22, 64 + i * 20, line, 13.5, t["text"]) for i, line in enumerate(lines)]
     x, lang = 22, repo["primaryLanguage"]
