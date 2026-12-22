@@ -1,14 +1,30 @@
-# Hey, I'm Emirhan (FrostSue) 👋
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg"><img src="./assets/banner-dark.svg" width="840" alt="FROSTSUE. Telegram Bots, Desktop Utilities, Mobile Apps"></picture>
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=FrostSue&color=7aa2f7&style=flat-square)
+<p align="center">
+  <a href="https://frostsue.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/link-website-light.svg"><img src="./assets/link-website-dark.svg" height="34" alt="Website: frostsue.github.io"></picture></a>
+  <a href="https://t.me/FrostSue"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/link-telegram-light.svg"><img src="./assets/link-telegram-dark.svg" height="34" alt="Telegram: @FrostSue"></picture></a>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/link-discord-light.svg"><img src="./assets/link-discord-dark.svg" height="34" alt="Discord: @frostsue"></picture>
+  <a href="https://buymeacoffee.com/frostsue"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/link-coffee-light.svg"><img src="./assets/link-coffee-dark.svg" height="34" alt="Buy Me a Coffee"></picture></a>
+</p>
 
-I'm an independent developer building Telegram bots, desktop tools, and mobile apps.
+## <picture><img src="./assets/kanji-about.svg" height="24" align="absmiddle" alt=""></picture> About
+
+Hey, I'm Emirhan (FrostSue) 👋 I'm an independent developer building Telegram bots, desktop tools, and mobile apps.
 
 Most of my projects revolve around **Python** bots and automations, **C#** desktop utilities, and **Flutter** mobile apps.
 
----
+## <picture><img src="./assets/kanji-projects.svg" height="24" align="absmiddle" alt=""></picture> Featured Projects
 
-### 🔧 Currently Working On
+<p align="center">
+  <a href="https://github.com/FrostSue/Phone-Tether-Tunnel"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-phone-tether-tunnel-light.svg"><img src="./assets/project-phone-tether-tunnel-dark.svg" width="418" alt="Phone-Tether-Tunnel: shares your phone's VLESS tunnel with a Windows PC over USB or Hotspot"></picture></a>
+  <a href="https://github.com/FrostSue/Winter-Desk"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-winter-desk-light.svg"><img src="./assets/project-winter-desk-dark.svg" width="418" alt="Winter-Desk: ambient winter desktop companion for Windows"></picture></a>
+  <a href="https://github.com/FrostSue/LinguaDash"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-linguadash-light.svg"><img src="./assets/project-linguadash-dark.svg" width="418" alt="LinguaDash: fast-paced English vocabulary game built with Flutter"></picture></a>
+  <a href="https://github.com/FrostSue/Free-UAV-Forecast"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-free-uav-forecast-light.svg"><img src="./assets/project-free-uav-forecast-dark.svg" width="418" alt="Free-UAV-Forecast: pre-flight drone weather inspection tool"></picture></a>
+</p>
+
+## <picture><img src="./assets/kanji-working.svg" height="24" align="absmiddle" alt=""></picture> Currently Working On
 
 <!-- WORKING-ON:START -->
 - [**MorphoScan**](https://github.com/FrostSue/MorphoScan) &mdash; Turns phone photos of receipts, invoices and documents into clean, flat scans using classical image processing: morphological closing, candidate quad scoring and perspective correction. No deep learning, runs offline.
@@ -18,56 +34,33 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 <sub>Last updated: 2026-12-22</sub>
 <!-- WORKING-ON:END -->
 
----
+## <picture><img src="./assets/kanji-stack.svg" height="24" align="absmiddle" alt=""></picture> Tech Stack
 
-### Featured Projects
+**Languages & Frameworks**
 
-- [**TG2XPoster**](https://github.com/FrostSue/TG2XPoster) &mdash; Real-time automation tool mirroring Telegram channel posts to X (Twitter) with smart media album grouping and auto-threading.
-- [**Winter-Desk**](https://github.com/FrostSue/Winter-Desk) &mdash; Ambient winter desktop companion for Windows featuring window-aware snowfall simulation, physics, and interactive decorations.
-- [**LinguaDash**](https://github.com/FrostSue/LinguaDash) &mdash; Fast-paced English vocabulary challenge game built with Flutter and Dart.
-- [**Free-UAV-Forecast**](https://github.com/FrostSue/Free-UAV-Forecast) &mdash; Pre-flight drone weather inspection tool with wind interpolation and storm alerts.
+<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Ccs%2Cdart%2Crust%2Cflutter%2Cflask%2Ctauri%2Cvue&perline=11&theme=light"><img src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Ccs%2Cdart%2Crust%2Cflutter%2Cflask%2Ctauri%2Cvue&perline=11&theme=dark" alt="Python, TypeScript, JavaScript, C#, Dart, Rust, Flutter, Flask, Tauri, Vue"></picture>
 
----
+**Tools & Environment**
 
-### Tech Stack
+<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cwindows%2Cgit%2Cgithub%2Cvscode&perline=11&theme=light"><img src="https://skillicons.dev/icons?i=docker%2Cwindows%2Cgit%2Cgithub%2Cvscode&perline=11&theme=dark" alt="Docker, Windows, Git, GitHub, VS Code"></picture>
 
-#### Languages & Frameworks
-[![Languages & Frameworks](https://skillicons.dev/icons?i=python,ts,js,cs,dart,flutter,rust,flask,docker)](https://skillicons.dev)
+## <picture><img src="./assets/kanji-metrics.svg" height="24" align="absmiddle" alt=""></picture> GitHub Metrics
 
-#### Tools & Environment
-[![Tools & Environment](https://skillicons.dev/icons?i=windows,git,github,vscode,tauri,vue)](https://skillicons.dev)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg"><img src="./assets/github-stats-dark.svg" width="418" alt="FrostSue GitHub stats: stars, commits, public repos, pull requests, issues and followers"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg"><img src="./assets/top-langs-dark.svg" width="418" alt="Most used languages across public repositories"></picture>
+</p>
 
----
-
-### GitHub Metrics
-
-<p align="left">
-  <img src="./assets/github-stats.svg" alt="FrostSue GitHub Stats" />
-  <img src="./assets/top-langs.svg" alt="Top Languages" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FrostSue/FrostSue/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/FrostSue/FrostSue/output/github-contribution-grid-snake-dark.svg" width="840" alt="Snake eating the contribution graph"></picture>
 </p>
 
 ---
 
-### Contribution Snake
-
-![Snake animation](https://raw.githubusercontent.com/FrostSue/FrostSue/output/github-contribution-grid-snake-dark.svg)
-
----
-
-### Support
-
-If you find my projects helpful, you can support my open-source work:
-
-<p align="left">
-  <a href="https://buymeacoffee.com/frostsue" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
-  </a>
+<p align="center">
+  If you find my projects helpful, you can support my open-source work on <a href="https://buymeacoffee.com/frostsue">Buy Me a Coffee</a>.
 </p>
 
----
-
-### Connect
-
-- **Telegram:** [@FrostSue](https://t.me/FrostSue)
-- **Discord:** `@frostsue`
-- **Website:** [frostsue.github.io](https://frostsue.github.io/)
+<p align="center">
+  <picture><img src="https://komarev.com/ghpvc/?username=FrostSue&color=db2777&style=flat-square" alt="Profile views"></picture>
+</p>
