@@ -27,11 +27,11 @@ Most of my projects revolve around **Python** bots and automations, **C#** deskt
 ## <picture><img src="./assets/kanji-working.svg" height="24" align="absmiddle" alt=""></picture> Currently Working On
 
 <!-- WORKING-ON:START -->
+- [**SRI-Uninstaller**](https://github.com/FrostSue/SRI-Uninstaller) &mdash; Open-source Windows uninstaller that finds the files and registry entries programs leave behind. Built with Rust, Tauri 2 and Vue 3.
 - [**MorphoScan**](https://github.com/FrostSue/MorphoScan) &mdash; Turns phone photos of receipts, invoices and documents into clean, flat scans using classical image processing: morphological closing, candidate quad scoring and perspective correction. No deep learning, runs offline.
 - [**ChloroScan**](https://github.com/FrostSue/ChloroScan) &mdash; Classical computer vision system for agricultural leaf disease detection and chlorophyll health ratio analysis — no deep learning, no GPU required
-- [**SRI-Uninstaller**](https://github.com/FrostSue/SRI-Uninstaller) &mdash; Windows installer/uninstaller management tool — scan, list and remove installed apps with a clean Tauri + Vue 3 interface
 
-<sub>Last updated: 2027-01-01</sub>
+<sub>Last updated: 2027-01-02</sub>
 <!-- WORKING-ON:END -->
 
 ## <picture><img src="./assets/kanji-stack.svg" height="24" align="absmiddle" alt=""></picture> Tech Stack
